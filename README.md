@@ -2,6 +2,13 @@
 
 [中文](#中文) · [English](#english)
 
+<table>
+  <tr>
+    <td><img src="assets/preview/preview-light.png" alt="Light Theme Preview" /></td>
+    <td><img src="assets/preview/preview-dark.png" alt="Dark Theme Preview" /></td>
+  </tr>
+</table>
+
 ---
 
 ## 中文
@@ -26,7 +33,7 @@ pip install -e .
 
 安装完成后任选一种方式启动：
 
-- 双击 `Run.vbs`
+- 双击 `Run.vbs`（无黑框直接启动）
 - 命令行运行：`python -m minemap_translator`
 
 ### 自定义背景与图标
@@ -58,7 +65,7 @@ pip install -e .
 
 Launch with either:
 
-- Double-click `Run.vbs`
+- Double-click `Run.vbs` (no console window)
 - Or run via terminal: `python -m minemap_translator`
 
 ### Customizing Artwork & Icon
